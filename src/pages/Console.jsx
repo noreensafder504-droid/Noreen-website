@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Page, Eyebrow, SecretEmoji } from "../components/ui.jsx";
+import CharacterScene from "../components/CharacterScene.jsx";
 import { me, summary, projects, experience, skills, cert } from "../data.js";
 
 const KV = ({ k, v }) => <div className="t-kv"><span className="t-k">{k}</span><span>{v}</span></div>;
@@ -32,7 +33,6 @@ const cmds = {
 };
 const names = Object.keys(cmds).filter((n) => !cmds[n].hide);
 const CHIPS = ["help", "whoami", "skills", "projects", "experience", "sudo hire noreen"];
-const GLYPHS = ["{ }", "</>", "=>", "[ ]", "( )", "&&", "#!", "0x2A", "::"];
 
 export default function Console() {
   const nav = useNavigate();
@@ -62,9 +62,9 @@ export default function Console() {
   return (
     <Page>
       <section className="cons" style={{ paddingTop: 0 }}>
-        <div className="glyphs" aria-hidden="true">{GLYPHS.map((g, i) => <span key={g} style={{ left: `${(i * 23 + 5) % 92}%`, top: `${(i * 37 + 8) % 85}%`, animationDelay: `${-i * 1.3}s` }}>{g}</span>)}</div>
+        <CharacterScene />
         <div className="wrap" style={{ position: "relative" }}>
-          <Eyebrow>psst… secret corner <SecretEmoji /></Eyebrow>
+          <Eyebrow>secret corner <SecretEmoji /></Eyebrow>
           <h2 className="rv">The dev <span className="serif">console</span></h2>
           <p className="t-intro rv">Type a command or tap one below. Everything it knows comes straight from my CV.</p>
           <div className="term rv" onClick={() => inp.current?.focus({ preventScroll: true })}>

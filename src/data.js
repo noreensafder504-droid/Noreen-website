@@ -11,7 +11,7 @@ export const tech = ["Python","Django","Django REST Framework","React.js","TypeS
 export const stats = [
   { n: 2, label: "Months of full stack & QA internship" },
   { n: 3, label: "Real products tested" },
-  { n: 2, label: "End-to-end AI projects built" },
+  { n: 5, label: "Projects built, 2 of them AI-powered" },
   { n: 2, label: "Languages: English & Urdu" },
 ];
 export const pillars = [
@@ -21,7 +21,28 @@ export const pillars = [
   ["Collaborate", "Agile sprint planning, daily updates, Git branching and pull requests for code review."],
 ];
 export const projects = [
-  { n: "01", title: "IntelliShop", sub: "AI-Powered Multi-Modal Product Discovery Chatbot", cls: "v1",
+  { n: "01", kind: "Personal project", title: "Restaurant QR Ordering", sub: "QR Ordering & Kitchen Display System", cls: "v3", private: true,
+    stack: ["TypeScript","Monorepo","Expo mobile app","Docker Compose","GitHub Actions","Playwright","Render"],
+    points: [
+      "A QR-code ordering and kitchen display system for restaurants, built as a TypeScript monorepo with separate apps, a shared package, menus and tests.",
+      "Table billing with equal bill splitting and payments, protected with rate limiting.",
+      "Expo mobile app connected to the backend, with a written mobile integration guide.",
+      "Docker Compose setup, GitHub Actions workflows, Playwright tests and a deployment configuration for Render.",
+    ] },
+  { n: "02", kind: "Personal project", title: "Scraper Automation Tool", sub: "Automated scraping, scheduling & alerts", cls: "v4",
+    link: "https://github.com/noreensafder504-droid/scraper-automation-Tool", stack: ["Python","Streamlit","Scheduler","Notifications"],
+    points: [
+      "Scraper and scheduler modules that collect data automatically on a schedule.",
+      "A notifications module that sends alerts, plus a Streamlit dashboard to view the results.",
+      "Clean structure with separate backend, utilities and tests.",
+    ] },
+  { n: "03", kind: "Personal project", title: "Email Auto-Reply System", sub: "Automatic email replies, React + Node.js", cls: "v5",
+    stack: ["React","Node.js","Email auto-reply"],
+    points: [
+      "A full stack app with a React front end and a Node.js back end.",
+      "Automatically sends email replies so people get an instant response.",
+    ] },
+  { n: "04", kind: "Academic project", title: "IntelliShop", sub: "AI-Powered Multi-Modal Product Discovery Chatbot", cls: "v1",
     stack: ["Python","Django","PostgreSQL","REST APIs","Machine Learning","NLP","Prompt Engineering"],
     points: [
       "Designed and built a multi-modal AI chatbot that understands both text and image inputs to give intelligent, context-aware product recommendations.",
@@ -29,7 +50,7 @@ export const projects = [
       "Developed a conversational interface that handles follow-up queries and guides users through product discovery.",
       "Applied prompt engineering techniques to keep responses accurate and user-friendly across diverse product categories.",
     ] },
-  { n: "02", title: "RishtaConnect", sub: "AI-Powered Matrimonial Platform", cls: "v2",
+  { n: "05", kind: "Academic project", title: "RishtaConnect", sub: "AI-Powered Matrimonial Platform", cls: "v2",
     stack: ["Django REST Framework","OpenAI GPT-4o-mini","PostgreSQL","Python","JWT Auth"],
     points: [
       "Designed and built a bilingual (Urdu/English) matrimonial platform with a custom AI scoring engine that matches profiles across sect, education, city and compatibility factors.",

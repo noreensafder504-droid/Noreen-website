@@ -12,7 +12,7 @@ export default function Home() {
         <Particles />
         <div className="orb" aria-hidden="true"><i className="r" /><i className="r r2" /><i className="core" /></div>
         <div className="wrap hw">
-          <span className="status"><span className="dot" />Open to Full Stack &amp; Python/Django roles</span>
+          <span className="status"><span className="dot" />Open to Full Stack Development roles</span>
           <h1 aria-label="Turning complex ideas into digital experiences.">
             <span className="ln"><span>Turning complex</span></span>
             <span className="ln"><span><span className="serif">ideas</span> into digital</span></span>
@@ -35,9 +35,9 @@ export default function Home() {
       </div></section>
       <section style={{ background: "var(--bg2)" }}><div className="wrap">
         <Eyebrow>Selected projects</Eyebrow>
-        <h2 className="rv">Two AI products, <span className="serif">built end to end</span></h2>
+        <h2 className="rv">Real projects, <span className="serif">built end to end</span></h2>
         <div className="grid4" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))" }}>
-          {projects.map((p) => (
+          {projects.slice(0, 3).map((p) => (
             <Link to="/projects" className="tile rv" key={p.title}>
               <small>{p.n}</small><h3>{p.title}</h3><p>{p.sub}</p>
               <div className="chips">{p.stack.slice(0, 4).map((s) => <span key={s}>{s}</span>)}</div>
@@ -47,7 +47,7 @@ export default function Home() {
       </div></section>
       <section><div className="wrap">
         <Link to="/console" className="secret rv">
-          <div className="eyebrow">psst… secret corner <SecretEmoji /></div>
+          <div className="eyebrow">secret corner <SecretEmoji /></div>
           <h2>Try my <span className="serif">dev console</span></h2>
           <p>Type commands like <code>skills</code> or <code>sudo hire noreen</code> and get answers straight from my CV.</p>
           <div className="s-term"><span>❯</span> help<i /></div>

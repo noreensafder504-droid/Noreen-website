@@ -43,8 +43,8 @@ export function Page({ children, className = "" }) {
   );
 }
 
-/** Little emoji that cycles next to "secret corner" labels. */
-const SECRET = ["🤫", "🕵️", "🗝️", "👀", "🔮"];
+/** Robot/tech emoji that cycles next to "secret corner" labels. */
+const SECRET = ["🤖", "👾", "💻", "🧠", "🦾"];
 export function SecretEmoji() {
   const [i, setI] = useState(0);
   useEffect(() => {

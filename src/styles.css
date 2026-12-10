@@ -140,3 +140,52 @@ form{grid-template-columns:1fr}.orb{opacity:.35;right:-30vw}.scroll{display:none
 .emo{display:inline-block;font-size:1.6em;line-height:1;margin-left:2px;letter-spacing:0;animation:emoPop .6s cubic-bezier(.2,1.6,.4,1) both,emoWob 2.2s ease-in-out .6s infinite}
 @keyframes emoPop{from{transform:scale(.2) rotate(-40deg);opacity:0}60%{transform:scale(1.3) rotate(12deg)}to{transform:none;opacity:1}}
 @keyframes emoWob{0%,100%{transform:rotate(0)}30%{transform:rotate(-10deg)}60%{transform:rotate(8deg)}}
+
+/* bigger robot emoji */
+.emo{font-size:3.2em;margin-left:6px}
+.eyebrow:has(.emo){margin-bottom:12px}
+
+/* ===== winking character scene ===== */
+.cons{overflow:visible;overflow-x:clip}
+.cons .wrap{z-index:2}.term{position:relative;z-index:2}
+.cscene{position:absolute;inset:0;pointer-events:none;--mx:0;--my:0}
+.cscene .side{position:absolute;top:-40px;width:clamp(200px,24vw,380px);opacity:.2;filter:blur(1.2px) saturate(.75);-webkit-mask-image:linear-gradient(#000 55%,transparent 95%);mask-image:linear-gradient(#000 55%,transparent 95%)}
+.cscene .side svg,.cscene .side img{width:100%;height:auto;display:block}
+.side.l{left:-4vw;transform:rotate(-5deg)}.side.r{right:-4vw;transform:scaleX(-1) rotate(-5deg)}
+.cstage{position:absolute;top:-130px;right:max(4vw,calc((100vw - 1240px)/2 + 60px));width:clamp(230px,31vw,430px);z-index:1}
+.cbob{animation:cbob 5s ease-in-out infinite;transform:translate(calc(var(--mx)*14px),calc(var(--my)*8px))}
+.cchar{width:100%;height:auto;display:block}
+@keyframes cbob{50%{translate:0 -10px}}
+.ring{position:absolute;left:-42%;top:50%;width:184%;height:auto;rotate:-9deg;overflow:visible}
+.ring.back{z-index:-1}.ring.front{z-index:2;filter:drop-shadow(0 0 8px rgba(124,108,246,.6));stroke-dasharray:1200;animation:rdash 6s ease-in-out infinite alternate}
+@keyframes rdash{from{stroke-dashoffset:260}to{stroke-dashoffset:0}}
+.dec{position:absolute;z-index:3}
+.heart{width:15%;animation:hfloat 4.5s ease-in-out infinite}.spark{animation:twk 2.8s ease-in-out infinite}
+.h1{left:-8%;top:12%}.h2{right:-36%;top:48%;width:12%;animation-delay:-1.5s}.h3{left:-46%;top:36%;width:11%;animation-delay:-3s}
+.s1{left:6%;top:8%;width:8%}.s2{right:-12%;top:62%;width:10%;animation-delay:-1s}.s3{right:-4%;top:2%;width:5%;animation-delay:-2s}.s4{left:-24%;top:70%;width:6%;animation-delay:-1.6s}
+.lines{right:-18%;top:6%;width:17%;animation:twk 2.2s ease-in-out infinite}
+@keyframes hfloat{50%{transform:translateY(-12px) rotate(6deg)}}@keyframes twk{50%{transform:scale(.6) rotate(20deg);opacity:.45}}
+@media(max-width:900px){.cscene .side{display:none}.cstage{top:-110px;right:3vw;width:clamp(130px,38vw,220px)}.h2,.h3,.s4{display:none}}
+
+/* ===== scene polish (fixes class clash + clutter) ===== */
+.cscene .side{top:-10px;width:clamp(200px,21vw,330px);opacity:.2;filter:blur(1.6px) saturate(.4) brightness(1.6) contrast(.8)}
+.side-l{left:-3vw;transform:rotate(-4deg)}.side-r{right:-3vw;transform:scaleX(-1) rotate(-4deg)}
+.cstage{top:-128px;right:max(6vw,calc((100vw - 1240px)/2 + 120px));width:clamp(220px,25vw,330px)}
+.ring{left:-34%;top:54%;width:168%;rotate:-7deg}
+.h1{left:-16%;top:8%;width:14%}.h2{right:-24%;top:40%;width:12%}
+.s1{left:2%;top:4%}.s2{right:-14%;top:60%}.s3{right:-2%;top:0}.s4{left:-26%;top:62%}
+.lines{right:-16%;top:4%}
+@media(max-width:900px){.cstage{top:-100px;right:3vw;width:clamp(120px,34vw,200px)}}
+
+/* bigger logo with name */
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:46px;height:46px;border-radius:15px;background:var(--fg);color:#fff;display:grid;place-items:center;font-weight:700;font-size:21px;letter-spacing:-.04em;box-shadow:0 10px 24px -10px rgba(15,23,42,.6)}
+.logo .nm{font-weight:600;font-size:18px;letter-spacing:-.02em;color:var(--fg)}
+@media(max-width:420px){.logo .nm{display:none}}
+
+/* ===== more projects ===== */
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.priv{display:inline-flex;align-items:center;gap:8px;margin-top:8px;padding:8px 16px;border:1px dashed var(--ln);border-radius:999px;font-size:14px;color:var(--mut)}
+.v3{background:radial-gradient(circle at 24% 22%,#b8f0ff,transparent 45%),linear-gradient(135deg,#22b8cf,#2f54eb 55%,#0f172a)}
+.v4{background:radial-gradient(circle at 78% 70%,#d8ccff,transparent 45%),linear-gradient(135deg,#7c5cff,#3b2fbd 55%,#0f172a)}
+.v5{background:conic-gradient(from 140deg at 50% 55%,#0f172a,#22b8cf,#6f8cff,#7c5cff,#0f172a 85%)}
