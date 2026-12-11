@@ -1,5 +1,6 @@
 import { ArrowUpRight, Lock } from "lucide-react";
 import { Page, Eyebrow } from "../components/ui.jsx";
+import Gallery from "../components/Gallery.jsx";
 import { CtaBand } from "../components/Shared.jsx";
 import { projects } from "../data.js";
 
@@ -12,7 +13,7 @@ export default function Projects() {
         <div style={{ marginTop: 48 }}>
           {projects.map((p) => (
             <article className="pcard" key={p.title}>
-              <div className={`pv ${p.cls} rv`}><b>{p.n}</b></div>
+              {p.shots ? <div className="rv gal-wrap"><Gallery shots={p.shots} cls={p.cls} /></div> : <div className={`pv ${p.cls} rv`}><b>{p.n}</b></div>}
               <div className="rv">
                 <div className="kicker">{p.kind}</div>
                 <h3>{p.title}</h3><div className="sub">{p.sub}</div>
