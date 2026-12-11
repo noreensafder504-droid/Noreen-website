@@ -67,6 +67,11 @@ export const projects = [
       { src: "/projects/email/02-settings.webp", alt: "Email Auto-Reply settings", cap: "Settings: reply message with the sender’s name, check interval, one reply per sender every N hours, look-back window and a never-reply list." },
     ] },
   { n: "04", kind: "Academic project", title: "IntelliShop", sub: "AI-Powered Multi-Modal Product Discovery Chatbot", cls: "v1",
+    shots: [
+      { src: "/projects/intellishop/01-home.webp", alt: "IntelliShop home page", cap: "Home page with featured banner, product categories and trending gadgets." },
+      { src: "/projects/intellishop/02-shop.webp", alt: "IntelliShop product listing", cap: "Product listing with category tabs and filters for price, brand, system and condition." },
+      { src: "/projects/intellishop/03-compare.webp", alt: "Product comparison table", cap: "Side-by-side comparison of laptop specifications and prices." },
+    ],
     stack: ["Python","Django","PostgreSQL","REST APIs","Machine Learning","NLP","Prompt Engineering"],
     points: [
       "Designed and built a multi-modal AI chatbot that understands both text and image inputs to give intelligent, context-aware product recommendations.",
