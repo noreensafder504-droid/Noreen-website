@@ -237,16 +237,12 @@ body.cc,body.cc a,body.cc button{cursor:auto!important}
 @media(max-width:560px){.logo .rl{display:none}}
 @media(max-width:420px){.logo .tx{display:none}}
 
-/* ===== 3D character image ===== */
-.cscene img{width:100%;height:auto;display:block;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
-.cscene .side{opacity:.22;filter:saturate(.7);width:clamp(180px,19vw,310px)}
-.cstage{top:-125px;right:max(22vw,calc((100vw - 1600px)/2 + 420px));width:clamp(240px,23vw,370px)}
-@media(max-width:1200px){.cstage{right:5vw}}
-@media(max-width:900px){.cstage{top:-100px;right:3vw;width:clamp(130px,36vw,210px)}}
+/* gallery: plain (no browser chrome) frames + small tag */
+.plainf{width:100%;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 34px 60px -22px rgba(0,0,0,.55)}
+.plainf img{display:block;width:100%;height:auto}
+.gtag{position:absolute;left:14px;top:14px;z-index:2;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--fg);font-size:12px;font-weight:700;letter-spacing:.04em}
 
-/* ===== phones/tablets: character sits above the title, not over the menu ===== */
-@media(max-width:900px){
-.cscene{position:relative;inset:auto;margin:-24px 0 24px}
-.cstage{position:relative;top:0;right:auto;margin:0 auto;width:clamp(180px,56vw,270px)}
-.emo{font-size:2.4em}
-}
+/* bigger, bolder header menu */
+.links a{font-size:17px;font-weight:600;color:#46506a;padding:9px 18px}
+.links a:hover{color:var(--fg)}
+.links a.active{color:#fff}

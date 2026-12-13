@@ -4,7 +4,7 @@ import { motion, useScroll, useSpring } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import Logo from "./Logo.jsx";
 
-const items = [["/", "Home"], ["/about", "About"], ["/projects", "Projects"], ["/experience", "Experience"], ["/contact", "Contact"], ["/console", ">_ Console"]];
+const items = [["/", "Home"], ["/about", "About"], ["/projects", "Projects"], ["/experience", "Experience"], ["/contact", "Contact"], ["/console", "Console"]];
 
 export default function Nav() {
   const [stuck, setStuck] = useState(false), [open, setOpen] = useState(false);
